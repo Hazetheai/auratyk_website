@@ -1,5 +1,5 @@
 <template>
-  <ProjectComponent v-if="project" :project="project">
+  <ProjectComponent v-if="project" class="rl-page" :project="project">
     <template #body>
       <RememberingLinnBody />
     </template>
@@ -53,3 +53,11 @@ export default {
   },
 }
 </script>
+
+<style lang="scss">
+// The cover here is a short five-panel strip, so the usual gap below a cover
+// (sized for tall 16:9 covers) reads as empty space. Tighten it on this page.
+.rl-page .page-cover-wrapper + .main__content {
+  padding-top: var(--space-xl);
+}
+</style>

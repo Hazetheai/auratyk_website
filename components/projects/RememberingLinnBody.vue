@@ -128,18 +128,25 @@
         <div>
           <h3 class="rl__label">One name, three things</h3>
           <p>
-            Remembering Linn began as a title. When I first arrived in Berlin, I
-            started making music again on a new synthesizer, after a long,
-            difficult stretch in Montreal when I hadn't played at all. I called
-            the first piece "remembering", because that's what it felt like.
-            Being in Berlin, it became Remembering Linn: remembering, Berlin.
-            It's also a quiet nod to my favourite musician, a couple of whose
-            tracks end in "Linn".
+            <a
+              class="link"
+              href="https://auratyk.bandcamp.com/track/remember-linn"
+              target="_blank"
+              rel="noopener"
+              >Remember Linn</a
+            >
+            began as a title. When I first arrived in Berlin, I started making
+            music again after a long, difficult stretch in Montreal when I
+            hadn't played at all. I was thinking about how I was trying to
+            remember to play music again, but Berlin was on my mind too, so the
+            name is a play on the two together. It's also a nod to one of my
+            favourite artists, a couple of whose tracks end in "Linn".
           </p>
           <p>
-            Since then the name has gathered a track on Form, my debut EP
-            (2022), a live set built from much of the same music, and this video
-            series.
+            Since then, the name has also come to represent the live set and
+            this video series, which came about after I had made the city my
+            home. These spaces started to intertwine with my memories of the
+            place: thus, Remembering Linn.
           </p>
         </div>
       </div>
@@ -398,10 +405,17 @@ $wide: 56rem;
   }
 }
 // The real photo: a fixed 16:9 frame (the U8 one is portrait), full in the lightbox.
+// Grayscale until hovered or focused, then the colour fades in.
 .rl-chapter__place {
   img {
     aspect-ratio: 16 / 9;
     object-fit: cover;
+    filter: grayscale(1);
+    transition: filter 0.9s ease;
+  }
+  &:hover img,
+  &:focus-within img {
+    filter: grayscale(0);
   }
   figcaption {
     margin-top: var(--space-xxs);
