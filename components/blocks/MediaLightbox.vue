@@ -79,6 +79,7 @@ const SCOPE = '.main'
 const SELECTOR = [
   '.page-cover',
   '.notion-sync-block figure img',
+  '[data-lightbox] figure img',
   '.notion-sync-block figure.video-embed--direct video',
   '.press__hero img',
   '.press__photo img',

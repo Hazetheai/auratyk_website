@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T11:37:11.851Z",
+  "fetchedAt": "2026-12-01T14:16:56.365Z",
   "items": [
     {
       "id": "35f70fd9-1edd-803a-b38d-c64c36514753",
@@ -271,12 +271,7 @@
       "properties": {
         "date": "2024-04-21",
         "coverUrl": "/images/projects/remembering-linn/hero.jpg",
-        "links": [
-          {
-            "platform": "YouTube",
-            "url": "https://youtu.be/ZJ1fI02uzpA"
-          }
-        ],
+        "links": [],
         "tags": [
           "Audio-Visual",
           "Video Series"

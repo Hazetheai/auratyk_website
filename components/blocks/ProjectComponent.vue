@@ -37,12 +37,16 @@
         </p>
       </header>
 
-      <!-- Body in its Notion order: media first, alternating with text. -->
-      <div
-        v-if="displayBody"
-        class="project__body notion-sync-block margin-top-lg"
-        v-html="displayBody"
-      ></div>
+      <!-- Body in its Notion order: media first, alternating with text.
+           A hard-coded project page can replace it through the body slot
+           (e.g. pages/projects/remembering-linn.vue). -->
+      <slot name="body">
+        <div
+          v-if="displayBody"
+          class="project__body notion-sync-block margin-top-lg"
+          v-html="displayBody"
+        ></div>
+      </slot>
 
       <!-- Bottom: where it was shown, links, then Details and Contact from Notion. -->
       <footer v-if="hasInfo" class="project__info margin-top-xl">
