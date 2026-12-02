@@ -2,7 +2,7 @@ const type = 'website'
 const url = 'https://auratyk.com'
 const title = 'Auratyk'
 const description =
-  'Official website for Auratyk, electronic music composer, producer and performer.'
+  'Auratyk, Berlin-based audio-visual artist: live AV performance, music, video and installation.'
 const socialImage = '/images/default-social-image.jpg'
 
 export default (meta) => {

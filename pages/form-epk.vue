@@ -19,7 +19,7 @@ export default {
     const pressRelease = (releases.items || []).find(r => r.slug === 'form-press')
     return {
       title: 'Form EPK',
-      description: 'Debut release from Auratyk. Available 18.11.22',
+      description: 'Debut release from Auratyk. Available 25.11.22',
       bioHtml: (bioPage && bioPage.bodyHtml) || '',
       pressHtml: (pressRelease && pressRelease.bodyHtml) || '',
     }

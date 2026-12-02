@@ -14,7 +14,10 @@ export function bodyTextLength(project) {
 // and add a CoverImage and it moves up on its own.
 const FEATURED_MIN_CHARS = 400
 export function isFeatured(project) {
-  return !!project?.properties?.coverUrl && bodyTextLength(project) >= FEATURED_MIN_CHARS
+  return (
+    !!project?.properties?.coverUrl &&
+    bodyTextLength(project) >= FEATURED_MIN_CHARS
+  )
 }
 
 function linkedShowDates(project) {
@@ -31,8 +34,14 @@ export function latestDate(project) {
   return dates[dates.length - 1] || project?.properties?.date || ''
 }
 
-// "2025" or "2025–2026", from the project date and its linked shows.
+// "2025" or "2025–2026". An explicit Date range on the project in Notion wins;
+// otherwise the span runs from the project date across its linked shows.
 export function yearSpan(project) {
+  const { date, dateEnd } = project?.properties || {}
+  if (date && dateEnd) {
+    const [a, b] = [String(date).slice(0, 4), String(dateEnd).slice(0, 4)]
+    return a === b ? a : `${a}–${b}`
+  }
   const years = [project?.properties?.date, ...linkedShowDates(project)]
     .filter(Boolean)
     .map((d) => String(d).slice(0, 4))

@@ -24,9 +24,8 @@
         loading="eager"
       />
       <figcaption class="text-xs color-contrast-medium margin-top-xxs">
-        {{ hero.caption }}<template v-if="hero.credit">
-          · Photo: {{ hero.credit }}</template
-        >
+        {{ hero.caption
+        }}<template v-if="hero.credit"> · Photo: {{ hero.credit }}</template>
       </figcaption>
     </figure>
 
@@ -78,8 +77,8 @@
     <div class="margin-bottom-xl">
       <h2 class="text-lg margin-bottom-sm">Photos</h2>
       <p class="text-sm color-contrast-medium margin-bottom-sm max-width-sm">
-        Web-size JPGs below; full-resolution files via “Hi-res photos (zip)”.
-        Free to use for press about Auratyk with the photo credit.
+        Use “Download” under each photo for the full-size file. Free to use for
+        press about Auratyk with the photo credit.
       </p>
       <div class="press__grid">
         <figure v-for="p in photos" :key="p.id" class="press__photo">
@@ -92,9 +91,8 @@
             loading="lazy"
           />
           <figcaption class="text-xs color-contrast-medium margin-top-xxs">
-            {{ p.caption }}<template v-if="p.credit">
-              · Photo: {{ p.credit }}</template
-            >
+            {{ p.caption
+            }}<template v-if="p.credit"> · Photo: {{ p.credit }}</template>
             ·
             <a :href="p.full" target="_blank" rel="noopener" download
               >Download</a
@@ -238,20 +236,24 @@ export default {
           download: true,
         },
         {
-          label: 'Tech rider (PDF)',
+          label: 'Portfolio (PDF)',
+          href: '/press/docs/Auratyk_Portfolio.pdf',
+          download: true,
+        },
+        {
+          label: 'CV (PDF)',
+          href: '/press/docs/Auratyk_CV.pdf',
+          download: true,
+        },
+        {
+          label: 'Tech rider + stage plot (PDF)',
           href: '/press/docs/Auratyk_Tech_Rider_read-rites.pdf',
           download: true,
         },
         {
-          label: 'Stage diagram (PDF)',
+          label: 'Stage plot (PDF)',
           href: '/press/docs/Auratyk_Stage_Diagram.pdf',
           download: true,
-        },
-        // TODO: replace with a Dropbox share link to images/selects (full-res) + logos
-        {
-          label: 'Hi-res photos (zip)',
-          href: '#hi-res-link-tbc',
-          download: false,
         },
       ],
       bios: [
@@ -275,7 +277,7 @@ export default {
           text: [
             'Auratyk is the audio-visual project of Jake Riordan (they/them, b. 1992, Cork, Ireland), based in Berlin. With a background in music performance and production, they create work that is overtly visual but grounded in, and driven by, sound.',
             'Inspired by our obsession with nostalgia, by folkloric traditions and by the impact of physical spaces, Auratyk builds distant but familiar landscapes from point-cloud scans, volumetric video and found footage, animated by glitchy, granulated sound that is both inspired by and derived from the places it comes from. The work evokes the fallibility of memory – digital and analogue.',
-            'They perform live AV sets in TouchDesigner and Ableton, most recently read:rites | cannibalize, a performance about cultural recycling. Recent shows include Berlin New Media Art Week (MaHalla, 2025), XoK Blackout at Neue Zukunft (2025) and B.L.O. Ateliers (2026). They also create live visuals for Culture Crush, including at Fusion Festival 2025.',
+            'They perform live AV sets in TouchDesigner and Ableton, most recently read:rites | cannibalize, a performance about cultural recycling. Recent shows include Berlin New Media Week (MaHalla, 2025, and The Space, 2026) and Media Drift × co:evolve at B.L.O. Ateliers (2026). With David Mathúna they made the installation Ceangailte, shown in Berlin and Cork in 2026. They also create live visuals for other artists, including Culture Crush at Fusion Festival 2025.',
           ],
         },
         {
@@ -296,7 +298,8 @@ export default {
           title: p.title,
           year: yearSpan(p),
           img: p.properties.coverUrl,
-          caption: p.properties.pressCaption || (p.properties.tags || []).join(' · '),
+          caption:
+            p.properties.pressCaption || (p.properties.tags || []).join(' · '),
           text: p.properties.pressText || p.description,
         })),
       shows: (showsData.items || [])

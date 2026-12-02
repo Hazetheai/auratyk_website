@@ -78,7 +78,14 @@
           </p>
           <p v-if="last">
             <span class="hud__label hud__scr">last</span>
-            <span class="hud__scr">{{ showLine(last) }}</span>
+            <span
+              ><NuxtLink
+                v-if="last.bodyHtml"
+                class="hud__scr"
+                :to="`/shows/${last.slug}`"
+                >{{ showLine(last) }}</NuxtLink
+              ><span v-else class="hud__scr">{{ showLine(last) }}</span></span
+            >
           </p>
           <p>
             <span class="hud__label hud__scr">next</span>
@@ -87,10 +94,10 @@
             }}</span>
           </p>
           <p class="hud__links">
-            <NuxtLink class="hud__scr" :to="`/projects/${lead.slug}`"
+            <NuxtLink class="hud__scr" to="/projects"
               >[ see the work ]</NuxtLink
             >
-            <NuxtLink class="hud__scr" to="/press">[ press kit ]</NuxtLink>
+            <NuxtLink class="hud__scr" to="/press">[ press ]</NuxtLink>
             <a class="hud__scr" href="mailto:info@auratyk.com">[ booking ]</a>
           </p>
         </div>

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T00:20:03.499Z",
+  "fetchedAt": "2026-12-02T23:13:04.408Z",
   "items": [
     {
       "id": "39f70fd9-1edd-80f6-9699-cdd016ec5630",
@@ -16,7 +16,7 @@
       "title": "Site Info",
       "slug": "site-info",
       "description": "Site Info",
-      "bodyHtml": "<p></p><p>Angaben gemäß § 5 TMG</p><h1><strong>Contact</strong></h1><p>Jake Riordan</p><p>Lübecker Str. 43\n10559 Berlin\nGermany</p><p>Email: info (at) auratyk.com</p><p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz DE344689092</p>",
+      "bodyHtml": "<p></p><p>Angaben gemäß § 5 DDG</p><h1><strong>Contact</strong></h1><p>Jake Riordan</p><p>Lübecker Str. 43\n10559 Berlin\nGermany</p><p>Email: info (at) auratyk.com</p><p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz DE344689092</p>",
       "properties": {
         "coverUrl": null
       }

@@ -15,7 +15,7 @@
           On {{ release.properties.mediums.join(' and ') }}
         </p>
 
-        <p class="main__content-intro">Out {{ release.properties.date }}</p>
+        <p class="main__content-intro">Out {{ (release.properties.date || '').split('-').reverse().join('.') }}</p>
 
         <div class="release-cover-wrapper">
           <img

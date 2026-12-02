@@ -18,8 +18,8 @@
     <div class="margin-bottom-lg">
       <div class="flex@md gap-lg justify-center items-center">
         <div class="text-center padding-right-lg@sm">
-          <h4 class="font-bold margin-bottom-xxs">Management/PR</h4>
-          <span class="link email-copy padding-y-md block" @click="copyEmail('jake@stefar.io')" title="Click to copy">jake@stefar.io</span>
+          <h4 class="font-bold margin-bottom-xxs">Contact</h4>
+          <span class="link email-copy padding-y-md block" @click="copyEmail('info@auratyk.com')" title="Click to copy">info@auratyk.com</span>
           <span v-if="copied" class="text-xs color-contrast-medium">Copied!</span>
           <SocialIcons />
         </div>

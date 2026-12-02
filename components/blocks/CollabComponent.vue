@@ -4,10 +4,10 @@
   >
     <div class="max-width-xs margin-bottom-lg">
       <div class="text-component">
-        <h1 class="main__content-heading">Collaborations &amp; Comissions</h1>
+        <h1 class="main__content-heading">Collaborations &amp; Commissions</h1>
         <p class="main__content-intro max-width-xxs">
           Looking to collaborate on a project or commission a piece? I'm open to
-          all kinds of possibilites - music videos &amp; visualisers,
+          all kinds of possibilities - music videos &amp; visualisers,
           interactive installations, tracks etc.
           <br />
           <br />

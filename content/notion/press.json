@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T00:21:14.366Z",
+  "fetchedAt": "2026-12-02T22:33:41.468Z",
   "items": [
     {
       "id": "42370fd9-1edd-816f-879d-fe1091a31777",
@@ -76,7 +76,7 @@
     {
       "id": "42370fd9-1edd-815b-add2-f03c37332e80",
       "caption": "read:rites | cannibalize, The Space, Berlin New Media Week 2026",
-      "credit": "Claudia Montesi",
+      "credit": "Isabelle Schmitz (video still)",
       "alt": "Hands on Push and controllers",
       "hero": false,
       "order": 7,
@@ -111,7 +111,7 @@
     },
     {
       "id": "42370fd9-1edd-8109-b292-df47e227dc74",
-      "caption": "Berlin New Media Art Week, MaHalla, 2025",
+      "caption": "Fractured Re:Call, Berlin New Media Week, MaHalla, 2025",
       "credit": "Ayca",
       "alt": "Auratyk at the controllers beside an LED screen",
       "hero": false,
@@ -123,7 +123,7 @@
     },
     {
       "id": "42370fd9-1edd-818a-90be-f7030cbbe60c",
-      "caption": "Berlin New Media Art Week, MaHalla, 2025",
+      "caption": "Fractured Re:Call, Berlin New Media Week, MaHalla, 2025",
       "credit": "Ayca",
       "alt": "Auratyk backlit by projection",
       "hero": false,
@@ -135,7 +135,7 @@
     },
     {
       "id": "42370fd9-1edd-81e1-8fb4-cf417c5d0186",
-      "caption": "Berlin New Media Art Week, MaHalla, 2025",
+      "caption": "Fractured Re:Call, Berlin New Media Week, MaHalla, 2025",
       "credit": "Ayca",
       "alt": "Auratyk performing to a seated audience",
       "hero": false,

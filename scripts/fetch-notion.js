@@ -366,6 +366,7 @@ async function fetchContentType(type, databaseId) {
       case 'projects':
         entry.properties = {
           date: getPropertyValue(props, 'Date'),
+          dateEnd: props.Date?.date?.end || null,
           coverUrl: getCoverUrl(props, 'CoverImage'),
           links: parseLinks(getPropertyValue(props, 'Links')),
           tags: getPropertyValue(props, 'Tags') || [],

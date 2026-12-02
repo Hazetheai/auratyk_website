@@ -6,7 +6,7 @@
       <div class="text-component">
         <h1 class="main__content-heading">Contact</h1>
         <p class="main__content-intro max-width-xxs">
-          Please send any and all request for collaborations, bookings, press
+          Please send any and all requests for collaborations, bookings, press
           info, tour dates etc. via the form below, or the email provided.
         </p>
       </div>
