@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T16:37:16.439Z",
+  "fetchedAt": "2026-12-02T00:21:13.828Z",
   "items": [
     {
       "id": "42370fd9-1edd-8178-92e6-d9f7a79efc25",
@@ -90,7 +90,7 @@
       "title": "Berlin New Media Art Week 2026",
       "slug": "read-rites-bnmw-2026",
       "description": "“read:rites | cannibalize” is an audio-visual critique of cultural recycling and the myth of progress, framed as a terminal command to dissect and devour the familiar. The performance interrogates how our media and culture, particularly music, are endlessly reworked, while true creativity is sacrificed to algorithmic hunger and corporate control.",
-      "bodyHtml": "<p>The third and most recent performance of read:rites | cannibalize, after XoK Blackout (December 2025) and B.L.O. Ateliers × co:evolve (February 2026).</p><p>A machine instructs a silent human operator to feed it the last century of recorded music, so that it can understand us. It devours the music decade by decade. With each pass the material is sampled and resampled faster, the loops get shorter, and the fragments come back more eroded.</p><figure><img src=\"/images/notion/42be0c32-sm.jpg\" data-full=\"/images/notion/42be0c32.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure><div class=\"notion-columns\" style=\"--cols:3\"><div class=\"notion-column\"><figure><img src=\"/images/notion/a22ecc0b.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div><div class=\"notion-column\"><figure><img src=\"/images/notion/2d75715d.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div><div class=\"notion-column\"><figure><img src=\"/images/notion/2ac3b88e.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div></div><div class=\"notion-columns\" style=\"--cols:3\"><div class=\"notion-column\"><figure><img src=\"/images/notion/f41b0c45-sm.jpg\" data-full=\"/images/notion/f41b0c45.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div><div class=\"notion-column\"><figure><img src=\"/images/notion/4ba2641a-sm.jpg\" data-full=\"/images/notion/4ba2641a.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div><div class=\"notion-column\"><figure><img src=\"/images/notion/50bcb0fe-sm.jpg\" data-full=\"/images/notion/50bcb0fe.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div></div>",
+      "bodyHtml": "<p>The second and most recent performance of read:rites | cannibalize, after B.L.O. Ateliers × co:evolve (February 2026). The first seed of the idea came from an AV set at an XoK night at Neue Zukunft in December 2025.</p><p>A machine instructs a silent human operator to feed it the last century of recorded music, so that it can understand us. It devours the music decade by decade. With each pass the material is sampled and resampled faster, the loops get shorter, and the fragments come back more eroded.</p><figure><img src=\"/images/notion/42be0c32-sm.jpg\" data-full=\"/images/notion/42be0c32.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure><div class=\"notion-columns\" style=\"--cols:3\"><div class=\"notion-column\"><figure><img src=\"/images/notion/a22ecc0b.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div><div class=\"notion-column\"><figure><img src=\"/images/notion/2d75715d.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div><div class=\"notion-column\"><figure><img src=\"/images/notion/2ac3b88e.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div></div><div class=\"notion-columns\" style=\"--cols:3\"><div class=\"notion-column\"><figure><img src=\"/images/notion/f41b0c45-sm.jpg\" data-full=\"/images/notion/f41b0c45.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div><div class=\"notion-column\"><figure><img src=\"/images/notion/4ba2641a-sm.jpg\" data-full=\"/images/notion/4ba2641a.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div><div class=\"notion-column\"><figure><img src=\"/images/notion/50bcb0fe-sm.jpg\" data-full=\"/images/notion/50bcb0fe.jpg\" alt=\"read:rites | cannibalize at The Space, Berlin New Media Week 2026\" loading=\"lazy\" /></figure></div></div>",
       "properties": {
         "venueAddress": "The Space, Kantstraße 149, 10623 Berlin",
         "country": "Germany",
@@ -323,16 +323,14 @@
         "participants": "Line Up",
         "showType": "AV Set",
         "showUrl": "",
-        "projects": [
-          "35f70fd9-1edd-8081-b73f-f48e2597930e"
-        ],
+        "projects": [],
         "coverUrl": null,
-        "event": "",
+        "event": "Blackout: Tension and Release, hosted by XoK",
         "curatedBy": "",
         "duration": "",
         "credits": "",
         "press": true,
-        "pressLabel": "XoK Blackout, Neue Zukunft – read:rites | cannibalize (premiere)"
+        "pressLabel": "XoK Blackout, Neue Zukunft – AV set"
       }
     },
     {
