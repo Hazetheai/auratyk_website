@@ -27,8 +27,8 @@
 </template>
 
 <script>
-// Placeholder loop cut from Isabelle Schmitz's BNMW 2026 film of read:rites.
-// Swap for the trailer once it exists. Built by Dropbox/Auratyk/website/media/_build/home-loop.py
+// Loop v2 (14 Dec 2026) from Isabelle Schmitz's BNMW 2026 film of read:rites.
+// Framed in Resolve (home-loop_*_v2); rendered by Dropbox/Auratyk/website/media/_build/render_home_loop.py
 const SOURCES = {
   wide: '/video/home-loop-readrites-16x9',
   tall: '/video/home-loop-readrites-9x16',
